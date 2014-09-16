@@ -1,5 +1,6 @@
 ![Proposed Data Model v0.1](http://i.imgur.com/iege7D2.jpg)
 
+## Proposed MongoDB Data Model v0.1
 
 Basically, three main collections:
 Party - Candidate/Committee info
