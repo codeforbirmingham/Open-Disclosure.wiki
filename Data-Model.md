@@ -9,10 +9,10 @@ Changes:
 * 'geo_data' added to Contributor, Payee, and Transaction. This would be a pre-insert task that would convert the input address to a latitude and longitude and store it in an array (or some format that's convenient). The transaction geo_data would come from the Contributor/Payee. 
 
 ### Collections
-Contributor - Full information for a Contributor on a Contribution type transaction (also a receipt?)
-Party - Candidate/Committee info with yearly meta data
-Payee - Full information for a Payee on an expenditure
-Transaction - Receipt/Contributor/Expenditure info
+* Contributor - Full information for a Contributor on a Contribution type transaction (also a receipt?)
+* Party - Candidate/Committee info with yearly meta data
+* Payee - Full information for a Payee on an expenditure
+* Transaction - Receipt/Contributor/Expenditure info
 
 ***
 
