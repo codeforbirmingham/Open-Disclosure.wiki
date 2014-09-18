@@ -1,3 +1,21 @@
+![Proposed MongoDB Data Model v0.2](http://i.imgur.com/b6j6aS4.png)
+
+## Proposed MongoDB Data Model v0.2
+
+Changes: 
+* Financier has been split into explicit Payee/Contributor. This is based on the assumption that it seems unlikely that a contributor is also a payee (although this could prove to be an interesting case we might want to revisit). 
+* 'meta' added to Party table. This should be a json object that uses the year as a key and aggregates meta data such as total contributions, expenditures etc. This would be a post data insert style task.
+* 'party_name' and 'other_name' added to Transaction, since the party name and other name (Payee/Contributor) would provided additional useful information if doing bulk analysis of transactions.
+* 'geo_data' added to Contributor, Payee, and Transaction. This would be a pre-insert task that would convert the input address to a latitude and longitude and store it in an array (or some format that's convenient). The transaction geo_data would come from the Contributor/Payee. 
+
+### Collections
+Contributor - Full information for a Contributor on a Contribution type transaction (also a receipt?)
+Party - Candidate/Committee info with yearly meta data
+Payee - Full information for a Payee on an expenditure
+Transaction - Receipt/Contributor/Expenditure info
+
+***
+
 ![Proposed Data Model v0.1](http://i.imgur.com/iege7D2.jpg)
 
 ## Proposed MongoDB Data Model v0.1
