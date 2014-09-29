@@ -1,3 +1,20 @@
+![Proposed MongoDB Data Model v0.3](http://i.imgur.com/xXzQiiU.png)
+
+## Proposed MongoDB Data Model v0.3
+
+Changes: 
+* Added District collection
+* Added transaction_id to Transactions, and made _id a generated id that will be unique.
+
+### Collections
+* Contributor - Full information for a Contributor on a Contribution type transaction (also a receipt?)
+* Party - Candidate/Committee info with yearly meta data
+* Payee - Full information for a Payee on an expenditure
+* Transaction - Receipt/Contributor/Expenditure info
+* District - Collection of districts with meta data (may also need Geodata).
+
+***
+
 ![Proposed MongoDB Data Model v0.2](http://i.imgur.com/b6j6aS4.png)
 
 ## Proposed MongoDB Data Model v0.2
