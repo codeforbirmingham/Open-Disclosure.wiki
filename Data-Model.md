@@ -1,3 +1,16 @@
+![Proposed MongoDB Data Model v0.4](http://i.imgur.com/GCkOGfz.png)
+
+## Changes:
+* Added party, office, distict, and place to Party. Removed committee_type. 
+* Added count, house_district, senate_district, and organization_type to Payee and Contributor.
+
+### Collections
+* Contributor - Full information for a Contributor on a Contribution type transaction (also a receipt?)
+* Party - Candidate/Committee info with yearly meta data
+* Payee - Full information for a Payee on an expenditure
+* Transaction - Receipt/Contributor/Expenditure info
+* District - Collection of districts with meta data (may also need Geodata).
+
 ![Proposed MongoDB Data Model v0.3](http://i.imgur.com/xXzQiiU.png)
 
 ## Proposed MongoDB Data Model v0.3
