@@ -2,60 +2,60 @@
 Here is the current state of the data model, which the files in data/import should match. A dash before a field means it's optional. With the exceptions of coordinate data, _id values, and in_state values, everything is a string.
 
 ### Party Collection
-* _id: orgID
-* name: CandidateName/CommitteeName, tidied up a bit
-* type: PAC|Candidate
-* -status: Active|Dissolved
-* -party: "Democrat" or "Republican" for example
-* -office: "State Representative" or "Sheriff" for example
-* -district: "House District 77" or "4th Judicial Circuit" for example
-* -place (??)
-* -phone: Official phone number
-* -email: Official email address
-* -url: Official website
-* -photoURL: a URL for a photo of them
-* -facebookID: facebook.com ID
-* -twitterID: twitter.com handle
+* **_id**: orgID
+* **name**: CandidateName/CommitteeName, tidied up a bit
+* **type**: PAC|Candidate
+* -**status**: Active|Dissolved
+* -**party**: "Democrat" or "Republican" for example
+* -**office**: "State Representative" or "Sheriff" for example
+* -**district**: "House District 77" or "4th Judicial Circuit" for example
+* -**place**: (??)
+* -**phone**: Official phone number
+* -**email**: Official email address
+* -**url**: Official website
+* -**photoURL**: a URL for a photo of them
+* -**facebookID**: facebook.com ID
+* -**twitterID**: twitter.com handle
 
 ### Payee Collection
-* _id: generated ID
-* name: LastName FirstName MI Suffix (or just the organization name)
-* address: Street Address, City, State Zip, Country (in most cases)
-* -organization_type: "Individual" or "PAC" for example
-* -geo_data: [latitude, longitude]
-* -county: County Name
-* -house_district: House District #
-* -senate_district: Senate District #
-* -in_state: 0|1 (Is the address in Alabama?)
+* **_id**: generated ID
+* **name**: LastName FirstName MI Suffix (or just the organization name)
+* **address**: Street Address, City, State Zip, Country (in most cases)
+* -**organization_type**: "Individual" or "PAC" for example
+* -**geo_data**: [latitude, longitude]
+* -**county**: County Name
+* -**house_district**: House District #
+* -**senate_district**: Senate District #
+* -**in_state**: 0|1 (Is the address in Alabama?)
 
 ### Contributor Collection
-* _id: generated ID
-* name: LastName FirstName MI Suffix (or just the organization name)
-* address: Street Address, City, State Zip, Country (in most cases)
-* -organization_type: "Individual" or "PAC" for example
-* -geo_data: [latitude, longitude]
-* -county: County Name
-* -house_district: House District #
-* -senate_district: Senate District #
-* -in_state: 0|1 (Is the address in Alabama?)
+* **_id**: generated ID
+* **name**: LastName FirstName MI Suffix (or just the organization name)
+* **address**: Street Address, City, State Zip, Country (in most cases)
+* -**organization_type**: "Individual" or "PAC" for example
+* -**geo_data**: [latitude, longitude]
+* -**county**: County Name
+* -**house_district**: House District #
+* -**senate_district**: Senate District #
+* -**in_state**: 0|1 (Is the address in Alabama?)
 
 ### Transaction Collection
-* type: Expenditure|Contribution|Receipt
-* transaction_type: "Cash (Itemized)" for example
-* party_id: orgID
-* party_name: Candidate Name or Committee Name, tidied up a bit
-* party_type: PAC|Candidate
-* contributor_id: either the _id for that contributor or "1"
-* amount: the cash value of the transaction (occasionally negative for some reason)
-* filed_date: MM/DD/YYYY
-* transaction_id: InKindContributionID/ContributionID/ExpenditureID/ReceiptID
-* amended: Y|N
-* -explanation: "Bank Fee" for example (only for Expenditures)
-* -purpose: "Food" for example (only for Expenditures)
-* -source_type: "Individual" for example (not for Expenditures)
-* -name: LastName FirstName MI Suffix or the organization name
-* -inkind_nature: Nature Of In-Kind Contribution ("Administrative" for example) 
-* -endorsers: For Receipts, sometimes a list of endorsers is available
+* **type**: Expenditure|Contribution|Receipt
+* **transaction_type**: "Cash (Itemized)" for example
+* **party_id**: orgID
+* **party_name**: Candidate Name or Committee Name, tidied up a bit
+* **party_type**: PAC|Candidate
+* **contributor_id**: either the _id for that contributor or "1"
+* **amount**: the cash value of the transaction (occasionally negative for some reason)
+* **filed_date**: MM/DD/YYYY
+* **transaction_id**: InKindContributionID/ContributionID/ExpenditureID/ReceiptID
+* **amended**: Y|N
+* -**explanation**: "Bank Fee" for example (only for Expenditures)
+* -**purpose**: "Food" for example (only for Expenditures)
+* -**source_type**: "Individual" for example (not for Expenditures)
+* -**name**: LastName FirstName MI Suffix or the organization name
+* -**inkind_nature**: Nature Of In-Kind Contribution ("Administrative" for example) 
+* -**endorsers**: For Receipts, sometimes a list of endorsers is available
 
 ### District Collection
 Coming soon
