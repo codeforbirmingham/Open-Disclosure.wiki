@@ -1,3 +1,5 @@
+## Proposed MongoDB Data Model v0.4
+
 ![Proposed MongoDB Data Model v0.4](http://i.imgur.com/GCkOGfz.png)
 
 ## Changes:
@@ -11,9 +13,9 @@
 * Transaction - Receipt/Contributor/Expenditure info
 * District - Collection of districts with meta data (may also need Geodata).
 
-![Proposed MongoDB Data Model v0.3](http://i.imgur.com/xXzQiiU.png)
-
 ## Proposed MongoDB Data Model v0.3
+
+![Proposed MongoDB Data Model v0.3](http://i.imgur.com/xXzQiiU.png)
 
 Changes: 
 * Added District collection
@@ -28,9 +30,9 @@ Changes:
 
 ***
 
-![Proposed MongoDB Data Model v0.2](http://i.imgur.com/b6j6aS4.png)
-
 ## Proposed MongoDB Data Model v0.2
+
+![Proposed MongoDB Data Model v0.2](http://i.imgur.com/b6j6aS4.png)
 
 Changes: 
 * Financier has been split into explicit Payee/Contributor. This is based on the assumption that it seems unlikely that a contributor is also a payee (although this could prove to be an interesting case we might want to revisit). 
@@ -46,9 +48,9 @@ Changes:
 
 ***
 
-![Proposed Data Model v0.1](http://i.imgur.com/iege7D2.jpg)
-
 ## Proposed MongoDB Data Model v0.1
+
+![Proposed Data Model v0.1](http://i.imgur.com/iege7D2.jpg)
 
 Basically, three main collections:
 Party - Candidate/Committee info
