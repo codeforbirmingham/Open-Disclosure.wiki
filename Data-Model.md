@@ -1,4 +1,4 @@
-## Proposed MongoDB Data Model v0.5
+## Proposed Data Model v0.5
 Here is the current state of the data model, which the files in data/import should match. A dash before a field means it's optional. With the exceptions of coordinate data, _id values, and in_state values, everything is a string.
 
 ### Party Collection
