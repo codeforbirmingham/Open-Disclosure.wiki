@@ -58,7 +58,8 @@ Here is the current state of the data model, which the files in data/import shou
 * -**endorsers**: For Receipts, sometimes a list of endorsers is available
 
 ### District Collection
-Coming soon
+* **name**: Name of the district
+* **ocdID**: OpenCivicData Identifier (from [here](https://github.com/opencivicdata/ocd-division-ids))
 
 
 ## Proposed MongoDB Data Model v0.4
