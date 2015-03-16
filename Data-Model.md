@@ -2,6 +2,7 @@
 Here is the current state of the data model, which the files in data/import should match. A dash before a field means it's optional. With the exceptions of coordinate data, _id values, and in_state values, everything is a string.
 
 ### Party Collection
+* **_API_status**: status code from Google Civic Info API
 * **_id**: orgID
 * **name**: CandidateName/CommitteeName, tidied up a bit
 * **type**: PAC|Candidate
@@ -18,6 +19,7 @@ Here is the current state of the data model, which the files in data/import shou
 * -**twitterID**: twitter.com handle
 
 ### Payee Collection
+* **_API_status**: status code from Google Geocoding API
 * **_id**: generated ID
 * **name**: LastName FirstName MI Suffix (or just the organization name)
 * **address**: Street Address, City, State Zip, Country (in most cases)
@@ -29,6 +31,7 @@ Here is the current state of the data model, which the files in data/import shou
 * -**in_state**: 0|1 (Is the address in Alabama?)
 
 ### Contributor Collection
+* **_API_status**: status code from Google Geocoding API
 * **_id**: generated ID
 * **name**: LastName FirstName MI Suffix (or just the organization name)
 * **address**: Street Address, City, State Zip, Country (in most cases)
