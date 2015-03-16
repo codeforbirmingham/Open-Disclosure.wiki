@@ -6,6 +6,7 @@ Here is the current state of the data model, which the files in data/import shou
 * **_id**: orgID
 * **name**: CandidateName/CommitteeName, tidied up a bit
 * **type**: PAC|Candidate
+* -**ocdID**: Open Civic Data identifier
 * -**status**: Active|Dissolved
 * -**party**: "Democrat" or "Republican" for example
 * -**office**: "State Representative" or "Sheriff" for example
