@@ -23,6 +23,7 @@ Here is the current state of the data model, which the files in data/import shou
 * **_id**: generated UUID
 * **name**: LastName FirstName MI Suffix (or just the organization name)
 * **address**: Street Address, City, State Zip, Country (in most cases)
+* **ExpenditureIDs**: provided ID values for the transactions to this payee
 * -**organization_type**: "Individual" or "PAC" for example
 * -**geo_data**: [latitude, longitude]
 * -**county**: County Name
@@ -35,6 +36,7 @@ Here is the current state of the data model, which the files in data/import shou
 * **_id**: generated UUID
 * **name**: LastName FirstName MI Suffix (or just the organization name)
 * **address**: Street Address, City, State Zip, Country (in most cases)
+* **InKindContributionIDs**|**ContributionIDs**|**ReceiptIDs**: provided ID values for transactions from this contributor
 * -**organization_type**: "Individual" or "PAC" for example
 * -**geo_data**: [latitude, longitude]
 * -**county**: County Name
