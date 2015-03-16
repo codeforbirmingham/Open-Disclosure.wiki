@@ -20,7 +20,7 @@ Here is the current state of the data model, which the files in data/import shou
 
 ### Payee Collection
 * **_API_status**: status code from Google Geocoding API
-* **_id**: generated ID
+* **_id**: generated UUID
 * **name**: LastName FirstName MI Suffix (or just the organization name)
 * **address**: Street Address, City, State Zip, Country (in most cases)
 * -**organization_type**: "Individual" or "PAC" for example
@@ -32,7 +32,7 @@ Here is the current state of the data model, which the files in data/import shou
 
 ### Contributor Collection
 * **_API_status**: status code from Google Geocoding API
-* **_id**: generated ID
+* **_id**: generated UUID
 * **name**: LastName FirstName MI Suffix (or just the organization name)
 * **address**: Street Address, City, State Zip, Country (in most cases)
 * -**organization_type**: "Individual" or "PAC" for example
