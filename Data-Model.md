@@ -1,11 +1,12 @@
 ## Proposed Data Model v0.5
-Here is the current state of the data model, which the files in data/import should match. A dash before a field means it's optional. With the exceptions of coordinate data, _id values, and in_state values, everything is a string.
+Here is the current state of the data model, which the files in data/import should match. A dash before a field means it's optional. With the exceptions of coordinate data, _id values, _API_timestamp values, and in_state values, everything is a string.
 
 ### Party Collection
 * **_API_status**: status code from Google Civic Info API
 * **_id**: orgID
 * **name**: CandidateName/CommitteeName, tidied up a bit
 * **type**: PAC|Candidate
+* -**_API_timestamp**: Unix timestamp for when the API data was received (int)
 * -**ocdID**: Open Civic Data identifier
 * -**status**: Active|Dissolved
 * -**party**: "Democrat" or "Republican" for example
@@ -25,6 +26,7 @@ Here is the current state of the data model, which the files in data/import shou
 * **name**: LastName FirstName MI Suffix (or just the organization name)
 * **address**: Street Address, City, State Zip, Country (in most cases)
 * **ExpenditureIDs**: provided ID values for the transactions to this payee
+* -**_API_timestamp**: Unix timestamp for when the API data was received (int)
 * -**organization_type**: "Individual" or "PAC" for example
 * -**geo_data**: [latitude, longitude]
 * -**county**: County Name
@@ -38,6 +40,7 @@ Here is the current state of the data model, which the files in data/import shou
 * **name**: LastName FirstName MI Suffix (or just the organization name)
 * **address**: Street Address, City, State Zip, Country (in most cases)
 * **InKindContributionIDs**|**ContributionIDs**|**ReceiptIDs**: provided ID values for transactions from this contributor
+* -**_API_timestamp**: Unix timestamp for when the API data was received (int)
 * -**organization_type**: "Individual" or "PAC" for example
 * -**geo_data**: [latitude, longitude]
 * -**county**: County Name
