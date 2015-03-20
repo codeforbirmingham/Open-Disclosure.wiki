@@ -40,7 +40,7 @@ Here is the current state of the data model, which should be matched by the util
 * **party_id**: orgID
 * **party_name**: Candidate Name or Committee Name, tidied up a bit
 * **party_type**: PAC|Candidate
-* **contributor_id**|**payee_id**: the _id for that contributor or payee
+* **transactee_id**: the _id for that contributor
 * **amount**: the cash value of the transaction (occasionally negative for some reason)
 * **filed_date**: MM/DD/YYYY
 * **transaction_id**: InKindContributionID/ContributionID/ExpenditureID/ReceiptID
