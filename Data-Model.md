@@ -1,5 +1,5 @@
 ## Proposed Data Model v0.5
-Here is the current state of the data model, which the files in data/import should match. A dash before a field means it's optional. With the exceptions of coordinate data, _id values, _API_timestamp values, and in_state values, everything is a string.
+Here is the current state of the data model, which should be matched by the utils/Generate*.py scripts. A dash before a field means it's optional. A field name starting with an underscore indicates it's for internal use by our system. With the exceptions of coordinate data, _id values, _API_timestamp values, lists of transaction IDs, and in_state values, everything is a string.
 
 ### Party Collection
 * **_API_status**: status code from Google Civic Info API
