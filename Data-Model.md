@@ -20,25 +20,13 @@ Here is the current state of the data model, which the files in data/import shou
 * -**facebookID**: facebook.com ID
 * -**twitterID**: twitter.com handle
 
-### Payee Collection
+### Transactee Collection
+* **transactee_type**: Contributor|Payee|ReceiptSource
 * **_API_status**: status code from Google Geocoding API
 * **_id**: generated UUID
 * **name**: FirstName MI LastName Suffix (or just the organization name)
 * **address**: Street Address, City, State Zip, Country (in most cases)
-* **ExpenditureIDs**: provided ID values for the transactions to this payee
-* -**organization_type**: "Individual" or "PAC" for example
-* -**geo_data**: [latitude, longitude]
-* -**county**: County Name
-* -**house_district**: House District #
-* -**senate_district**: Senate District #
-* -**in_state**: 0|1 (Is the address in Alabama?)
-
-### Contributor Collection
-* **_API_status**: status code from Google Geocoding API
-* **_id**: generated UUID
-* **name**: FirstName MI LastName Suffix (or just the organization name)
-* **address**: Street Address, City, State Zip, Country (in most cases)
-* **InKindContributionIDs**|**ContributionIDs**|**ReceiptIDs**: provided ID values for transactions from this contributor
+* **InKindContributionIDs**|**ContributionIDs**|**ReceiptIDs**|**ExpenditureIDs**: provided transaction ID(s) as a list
 * -**organization_type**: "Individual" or "PAC" for example
 * -**geo_data**: [latitude, longitude]
 * -**county**: County Name
