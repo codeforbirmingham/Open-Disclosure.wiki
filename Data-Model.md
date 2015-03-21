@@ -12,7 +12,7 @@ Here is the current state of the data model, which should be matched by the util
 * -**party**: "Democrat" or "Republican" for example
 * -**office**: "State Representative" or "Sheriff" for example
 * -**district**: "House District 77" or "4th Judicial Circuit" for example
-* -**place**: (??)
+* -**place**: For example if there are 8 district court judges, this number could be 1-8
 * -**phone**: Official phone number
 * -**email**: Official email address
 * -**url**: Official website
