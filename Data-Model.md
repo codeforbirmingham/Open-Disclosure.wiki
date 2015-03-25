@@ -27,6 +27,7 @@ Here is the current state of the data model, which should be matched by the util
 * **name**: FirstName MI LastName Suffix (or just the organization name)
 * **address**: Street Address, City, State Zip, Country (in most cases)
 * **InKindContributionIDs**|**ContributionIDs**|**ReceiptIDs**|**ExpenditureIDs**: provided transaction ID(s) as a list
+* -**_API_timestamp**: Unix timestamp for when the API data was received (int)
 * -**organization_type**: "Individual" or "PAC" for example
 * -**geo_data**: [latitude, longitude]
 * -**county**: County Name
