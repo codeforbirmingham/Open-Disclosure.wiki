@@ -36,7 +36,7 @@ Here is the current state of the data model, which should be matched by the util
 * -**in_state**: 0|1 (Is the address in Alabama?)
 
 ### Transaction Collection
-* **type**: Expenditure|Contribution|Receipt
+* **type**: Expenditure|Contribution|InKindContribution|Receipt
 * **transaction_type**: "Cash (Itemized)" for example
 * **party_id**: orgID
 * **party_name**: Candidate Name or Committee Name, tidied up a bit
