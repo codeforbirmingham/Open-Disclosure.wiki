@@ -1,12 +1,12 @@
 ## Proposed Data Model v0.5
-Here is the current state of the data model, which should be matched by the utils/Generate*.py scripts. A dash before a field means it's optional. A field name starting with an underscore indicates it's for internal use by our system. With the exceptions of coordinate data, _id values, _API_timestamp values, lists of transaction IDs, and in_state values, everything is a string.
+Here is the current state of the data model, which should be matched by the utils/Generate*.py scripts. A dash before a field means it's optional. With the exceptions of coordinate data, API_timestamp values, lists of transaction IDs, and in_state values, everything is a string.
 
 ### Party Collection
-* **_API_status**: status code from Google Civic Info API
-* **_id**: orgID
+* **API_status**: status code from Google Civic Info API
+* **ID**: orgID
 * **name**: CandidateName/CommitteeName, tidied up a bit
 * **type**: PAC|Candidate
-* -**_API_timestamp**: Unix timestamp for when the API data was received (int)
+* -**API_timestamp**: Unix timestamp for when the API data was received (int)
 * -**ocdID**: Open Civic Data identifier
 * -**status**: Active|Dissolved
 * -**party**: "Democrat" or "Republican" for example
@@ -22,12 +22,12 @@ Here is the current state of the data model, which should be matched by the util
 
 ### Transactee Collection
 * **transactee_type**: Contributor|Payee|ReceiptSource
-* **_API_status**: status code from Google Geocoding API
-* **_id**: generated UUID
+* **API_status**: status code from Google Geocoding API
+* **ID**: generated UUID
 * **name**: FirstName MI LastName Suffix (or just the organization name)
 * **address**: Street Address, City, State Zip, Country (in most cases)
 * **InKindContributionIDs**|**ContributionIDs**|**ReceiptIDs**|**ExpenditureIDs**: provided transaction ID(s) as a list
-* -**_API_timestamp**: Unix timestamp for when the API data was received (int)
+* -**API_timestamp**: Unix timestamp for when the API data was received (int)
 * -**organization_type**: "Individual" or "PAC" for example
 * -**geo_data**: [latitude, longitude]
 * -**county**: County Name
@@ -38,13 +38,13 @@ Here is the current state of the data model, which should be matched by the util
 ### Transaction Collection
 * **type**: Expenditure|Contribution|InKindContribution|Receipt
 * **transaction_type**: "Cash (Itemized)" for example
-* **party_id**: orgID
+* **party_ID**: orgID
 * **party_name**: Candidate Name or Committee Name, tidied up a bit
 * **party_type**: PAC|Candidate
-* **transactee_id**: the _id for that contributor
+* **transactee_ID**: the _id for that contributor
 * **amount**: the cash value of the transaction (occasionally negative for some reason)
 * **filed_date**: MM/DD/YYYY
-* **transaction_id**: InKindContributionID/ContributionID/ExpenditureID/ReceiptID
+* **transaction_ID**: InKindContributionID/ContributionID/ExpenditureID/ReceiptID
 * **amended**: Y|N
 * -**explanation**: "Bank Fee" for example (only for Expenditures)
 * -**purpose**: "Food" for example (only for Expenditures)
