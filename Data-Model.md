@@ -3,7 +3,7 @@ Here is the current state of the data model, which should be matched by the util
 
 ### Party Collection
 * **API_status**: status code from Google Civic Info API
-* **ID**: orgID
+* **id**: orgID
 * **name**: CandidateName/CommitteeName, tidied up a bit
 * **type**: PAC|Candidate
 * -**API_timestamp**: Unix timestamp for when the API data was received (int)
@@ -23,7 +23,7 @@ Here is the current state of the data model, which should be matched by the util
 ### Transactee Collection
 * **transactee_type**: Contributor|Payee|ReceiptSource
 * **API_status**: status code from Google Geocoding API
-* **ID**: generated UUID
+* **id**: generated UUID
 * **name**: FirstName MI LastName Suffix (or just the organization name)
 * **address**: Street Address, City, State Zip, Country (in most cases)
 * **InKindContributionIDs**|**ContributionIDs**|**ReceiptIDs**|**ExpenditureIDs**: provided transaction ID(s) as a list
