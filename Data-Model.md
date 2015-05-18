@@ -26,7 +26,8 @@ Here is the current state of the data model, which should be matched by the util
 * **id**: generated UUID
 * **name**: FirstName MI LastName Suffix (or just the organization name)
 * **address**: Street Address, City, State Zip, Country (in most cases)
-* **transaction_ids**: A dictionary with non-empty lists as values. Looks like {'InKindContributionIDs' : [txIDs], 'ContributionIDs' : [txIDs], 'ReceiptIDs' : [txIDs], 'ExpenditureIDs' : [txIDs]}
+* **transaction_type**: InKindContribution|Contribution|Receipt|Expenditure
+* **transaction_ids**: A non-empty list of transaction IDs
 * -**API_timestamp**: Unix timestamp for when the API data was received (int)
 * -**organization_type**: "Individual" or "PAC" for example
 * -**geo_data**: [latitude, longitude]
