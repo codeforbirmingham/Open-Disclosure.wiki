@@ -53,7 +53,7 @@ Here is the current state of the data model, which should be matched by the util
 * -**source_type**: "Individual" for example (not for Expenditures)
 * -**name**: FirstName MI LastName Suffix or the organization name
 * -**inkind_nature**: Nature Of In-Kind Contribution ("Administrative" for example) 
-* -**endorsers**: For Receipts, sometimes a list of people who will guarantee part of the loan
+* -**endorsers**: For Receipts, sometimes a list of people who will guarantee part of the loan. For each guarantor, the format is [name, address, amount].
 
 ### District Collection
 * **name**: Name of the district
