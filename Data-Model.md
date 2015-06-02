@@ -43,10 +43,10 @@ Here is the current state of the data model, which should be matched by the util
 * **party_ID**: orgID
 * **party_name**: Candidate Name or Committee Name, tidied up a bit
 * **party_type**: PAC|Candidate
-* **transactee_ID**: the _id for that contributor
+* **transactee_id**: the _id for that contributor
 * **amount**: the cash value of the transaction (occasionally negative for some reason)
 * **filed_date**: MM/DD/YYYY
-* **transaction_ID**: InKindContributionID/ContributionID/ExpenditureID/ReceiptID
+* **transaction_id**: InKindContributionID/ContributionID/ExpenditureID/ReceiptID
 * **amended**: Y|N
 * -**explanation**: "Bank Fee" for example (only for Expenditures)
 * -**purpose**: "Food" for example (only for Expenditures)
