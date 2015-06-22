@@ -19,6 +19,9 @@ Here is the current state of the data model, which should be matched by the util
 * -**photoURL**: a URL for a photo of them
 * -**facebookID**: facebook.com ID
 * -**twitterID**: twitter.com handle
+* -**office_address**: Street address of their office
+* -**openstates_id**: ID for lookup on openstates.org
+* -**influenceexplorer_id**: ID for lookup on influenceexplorer.com
 
 ### Transactee Collection
 * **transactee_type**: Contributor|Payee|ReceiptSource
