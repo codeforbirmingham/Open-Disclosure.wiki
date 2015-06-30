@@ -1,9 +1,10 @@
-## Proposed Data Model v0.5
+## Data Model v1.0
 Here is the current state of the data model, which should be matched by the utils/Generate*.py scripts. A dash before a field means it's optional. With the exceptions of coordinate data, API_timestamp values, lists of transaction IDs, and in_state values, everything is a string.
 
 ### Party Collection
 * **API_status**: status code from Google Civic Info API
-* **id**: orgID
+* **id**: generated UUID
+* **org_id**: orgID from FCPA system
 * **name**: CandidateName/CommitteeName, tidied up a bit
 * **type**: PAC|Candidate
 * **filed_year**: the year of the data where this party was found
