@@ -6,6 +6,7 @@ Here is the current state of the data model, which should be matched by the util
 * **id**: orgID
 * **name**: CandidateName/CommitteeName, tidied up a bit
 * **type**: PAC|Candidate
+* **filed_year**: the year of the data where this party was found
 * -**API_timestamp**: Unix timestamp for when the API data was received (int)
 * -**ocdID**: Open Civic Data identifier
 * -**status**: Active|Dissolved
@@ -31,6 +32,7 @@ Here is the current state of the data model, which should be matched by the util
 * **address**: Street Address, City, State Zip, Country (in most cases)
 * **transaction_type**: InKindContribution|Contribution|Receipt|Expenditure
 * **transaction_ids**: A non-empty list of transaction IDs
+* **filed_year**: the year of the data where this transactee was found
 * -**API_timestamp**: Unix timestamp for when the API data was received (int)
 * -**organization_type**: "Individual" or "PAC" for example
 * -**geo_data**: [latitude, longitude]
@@ -51,6 +53,7 @@ Here is the current state of the data model, which should be matched by the util
 * **filed_date**: MM/DD/YYYY
 * **transaction_id**: InKindContributionID/ContributionID/ExpenditureID/ReceiptID
 * **amended**: Y|N
+* **filed_year**: the year of the data where this transaction was found
 * -**explanation**: "Bank Fee" for example (only for Expenditures)
 * -**purpose**: "Food" for example (only for Expenditures)
 * -**source_type**: "Individual" for example (not for Expenditures)
