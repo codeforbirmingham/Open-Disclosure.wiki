@@ -4,7 +4,7 @@ Here is the current state of the data model, which should be matched by the util
 ### Party Collection
 * **API_status**: status code from Google Civic Info API
 * **id**: generated UUID
-* **org_id**: orgID from FCPA system
+* **org_id**: orgID from FCPA system (this changes for different campaigns)
 * **name**: CandidateName/CommitteeName, tidied up a bit
 * **type**: PAC|Candidate
 * **filed_year**: the year of the data where this party was found
@@ -49,7 +49,7 @@ Here is the current state of the data model, which should be matched by the util
 * **type**: Expenditure|Contribution|InKindContribution|Receipt
 * **transaction_type**: "Cash (Itemized)" for example
 * **party_id**: generated UUID for the involved Party
-* **transactee_id**: the _id for that contributor
+* **transactee_id**: the id for the involved Contributor/ReceiptSource/etc
 * **amount**: the cash value of the transaction (occasionally negative for some reason)
 * **filed_date**: MM/DD/YYYY
 * **transaction_id**: InKindContributionID/ContributionID/ExpenditureID/ReceiptID
