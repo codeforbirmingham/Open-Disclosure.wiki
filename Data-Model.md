@@ -8,6 +8,7 @@ Here is the current state of the data model, which should be matched by the util
 * **name**: CandidateName/CommitteeName, tidied up a bit
 * **type**: PAC|Candidate
 * **filed_year**: the year of the data where this party was found
+* -**equivalent_ids**: UUIDs for Party records from other filing years that refer to the same entity
 * -**API_timestamp**: Unix timestamp for when the API data was received (int)
 * -**ocdID**: Open Civic Data identifier
 * -**status**: Active|Dissolved
@@ -34,6 +35,7 @@ Here is the current state of the data model, which should be matched by the util
 * **transaction_type**: InKindContribution|Contribution|Receipt|Expenditure
 * **transaction_ids**: A non-empty list of transaction IDs
 * **filed_year**: the year of the data where this transactee was found
+* -**equivalent_ids**: UUIDs for Transactee records from other filing years that refer to the same entity
 * -**API_timestamp**: Unix timestamp for when the API data was received (int)
 * -**organization_type**: "Individual" or "PAC" for example
 * -**geo_data**: [latitude, longitude]
