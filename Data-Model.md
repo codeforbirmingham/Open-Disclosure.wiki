@@ -48,7 +48,7 @@ Here is the current state of the data model, which should be matched by the util
 * **id**: generated UUID
 * **type**: Expenditure|Contribution|InKindContribution|Receipt
 * **transaction_type**: "Cash (Itemized)" for example
-* **party_ID**: orgID
+* **party_id**: orgID
 * **party_name**: Candidate Name or Committee Name, tidied up a bit
 * **party_type**: PAC|Candidate
 * **transactee_id**: the _id for that contributor
