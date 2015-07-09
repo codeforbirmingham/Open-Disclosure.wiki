@@ -1,5 +1,5 @@
 ## Data Model v1.0
-Here is the current state of the data model, which should be matched by the utils/Generate*.py scripts. A dash before a field means it's optional. With the exceptions of coordinate data, API_timestamp values, lists of transaction IDs, and in_state values, everything is a string.
+Here is the current state of the data model, which should be matched by the utils/Generate*.py scripts. A dash before a field means it's optional. With the exceptions of coordinate data, API_timestamp values, lists of transaction IDs, lists of endorsers, and in_state values, everything is a string.
 
 ### Party Collection
 * **API_status**: status code from Google Civic Info API
@@ -37,7 +37,7 @@ Here is the current state of the data model, which should be matched by the util
 * **filed_year**: the year of the data where this transactee was found
 * -**equivalent_ids**: UUIDs for Transactee records from other filing years that refer to the same entity
 * -**API_timestamp**: Unix timestamp for when the API data was received (int)
-* -**organization_type**: "Individual" or "PAC" for example
+* -**organization_type**: "Individual" or "Group/Business/Corporation" for example
 * -**geo_data**: [latitude, longitude]
 * -**county**: County Name
 * -**house_district**: House District #
