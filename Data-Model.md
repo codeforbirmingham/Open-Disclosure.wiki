@@ -4,7 +4,7 @@ Here is the current state of the data model, which should be matched by the util
 ### Party Collection
 * **API_status**: status code from Google Civic Info API
 * **id**: generated UUID
-* **org_id**: orgID from FCPA system (this changes for different campaigns)
+* **org_id**: orgID from FCPA system (this changes for different campaigns). This could be empty if it's a PAC that only has recorded transactions with Candidates.
 * **name**: CandidateName/CommitteeName, tidied up a bit
 * **type**: PAC|Candidate
 * **filed_year**: the year of the data where this party was found
@@ -49,12 +49,13 @@ Here is the current state of the data model, which should be matched by the util
 * **type**: Expenditure|Contribution|InKindContribution|Receipt
 * **transaction_type**: "Cash (Itemized)" for example
 * **party_id**: generated UUID for the involved Party
-* **transactee_id**: the id for the involved Contributor/ReceiptSource/etc
+* **transactee_id**: the id for the involved Contributor/ReceiptSource/etc. If the involved party is a PAC, this is actually a Party ID, not a Transactee ID!
 * **amount**: the cash value of the transaction (occasionally negative for some reason)
 * **filed_date**: MM/DD/YYYY
 * **transaction_id**: InKindContributionID/ContributionID/ExpenditureID/ReceiptID
 * **amended**: Y|N
 * **filed_year**: the year of the data where this transaction was found
+* **party_to_party**: 0|1 (Is this transaction PAC ->/<- Candidate rather than Transactee ->/<- Party?) 
 * -**explanation**: "Bank Fee" for example (only for Expenditures)
 * -**purpose**: "Food" for example (only for Expenditures)
 * -**source_type**: "Individual" for example (not for Expenditures)
