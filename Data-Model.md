@@ -10,7 +10,7 @@ Here is the current state of the data model, which should be matched by the util
 * **filed_year**: the year of the data where this party was found
 * -**equivalent_ids**: UUIDs for Party records from other filing years that refer to the same entity
 * -**API_timestamp**: Unix timestamp for when the API data was received (int)
-* -**ocdID**: Open Civic Data identifier
+* -**ocd_id**: Open Civic Data identifier
 * -**status**: Active|Dissolved
 * -**party**: "Democrat" or "Republican" for example
 * -**office**: "State Representative" or "Sheriff" for example
@@ -19,9 +19,9 @@ Here is the current state of the data model, which should be matched by the util
 * -**phone**: Official phone number
 * -**email**: Official email address
 * -**url**: Official website
-* -**photoURL**: a URL for a photo of them
-* -**facebookID**: facebook.com ID
-* -**twitterID**: twitter.com handle
+* -**photo_url**: a URL for a photo of them
+* -**facebook_id**: facebook.com ID
+* -**twitter_id**: twitter.com handle
 * -**office_address**: Street address of their office
 * -**openstates_id**: ID for lookup on openstates.org
 * -**influenceexplorer_id**: ID for lookup on influenceexplorer.com
@@ -65,4 +65,4 @@ Here is the current state of the data model, which should be matched by the util
 
 ### District Collection
 * **name**: Name of the district
-* **ocdID**: OpenCivicData Identifier (from [here](https://github.com/opencivicdata/ocd-division-ids))
+* **ocd_id**: OpenCivicData Identifier (from [here](https://github.com/opencivicdata/ocd-division-ids))
